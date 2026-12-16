@@ -6,16 +6,16 @@ cask "crucible" do
     end
   end
 
-  version "0.2.20"
+  version "0.2.21"
 
   on_macos do
     on_intel do
       url "https://github.com/ryanwersal/crucible/releases/download/v#{version}/crucible_#{version}_darwin_amd64.tar.gz"
-      sha256 "8be5a00f0c845f7c3101f2f8a6a48dd7a2918aece01248dfbcb50548e311ca23"
+      sha256 "0dd3c426efba12e3746f1f82c5ac3860c1cc4973987b48c8689ce402de6161fd"
     end
     on_arm do
       url "https://github.com/ryanwersal/crucible/releases/download/v#{version}/crucible_#{version}_darwin_arm64.tar.gz"
-      sha256 "ce69a549bea26a7e388147de9242dac39fdc08d82ddaa435cee097ab7ffc0d88"
+      sha256 "75d9b78807ebe96b2e88986ccc828f9f3604cd69cddd874e4bcf7a518d47edf5"
     end
   end
 
