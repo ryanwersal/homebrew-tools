@@ -1,9 +1,9 @@
 cask "gossamer" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.1.3"
-  sha256 arm:   "d2d7c9208aa865b18a29fc350b8e016d40ef82e863923755528ec65eec683988",
-         intel: "9d71f22dec160746380b7aa7e44f5a3ac63f31c16a73e00f486e268107d6604e"
+  version "0.1.4"
+  sha256 arm:   "5fe0735e7b6ec3502360d0d50646db5e5df951f5b2be51527e9a017215564289",
+         intel: "1ef3f714e652f0dd2b5285695039829da0ad575ec8d95866280fc5319484f559"
 
   url "https://github.com/ryanwersal/gossamer/releases/download/v#{version}/gossamer_#{version}_darwin_#{arch}.tar.gz"
   name "Gossamer"
