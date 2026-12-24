@@ -1,6 +1,6 @@
 cask "gossamer-desktop" do
-  version "0.2.0"
-  sha256 "44058e76c3f622a1a89189f73393354177376ebbaa231aa279347fafc5f11725"
+  version "0.2.1"
+  sha256 "3e2a26baf5e113b9b64e71661ebccb87861a5b2dbe598d281217dd2c5891b67e"
 
   url "https://github.com/ryanwersal/gossamer/releases/download/v#{version}/Gossamer.app.zip"
   name "Gossamer Desktop"
