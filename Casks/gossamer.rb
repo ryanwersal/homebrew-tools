@@ -16,4 +16,10 @@ cask "gossamer" do
   end
 
   binary "gossamer"
+
+  postflight_steps do
+    on_macos do
+      run "/usr/bin/xattr", args: ["-d", "com.apple.quarantine", "{{staged_path}}/gossamer"], must_succeed: false
+    end
+  end
 end
